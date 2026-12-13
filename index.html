@@ -3,364 +3,476 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MS Dhoni</title>
-    <style>
-        *{
-            font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif
-        }
-        .tribute-nav {
-            background-color: #b7b8b2;
-            padding: 12px 24px;
-            top: 0;
-            z-index: 1000;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 16px;
-        }
-        .tribute-nav a {
-            color: #3a2f2f;
-            text-decoration: none;
-            margin-right: 20px;
-            font-weight: bold;
-        }
-        .tribute-nav .nav-brand {
-            color: #3a2f2f;
-            font-size: 18px;
-            font-weight: 800;
-            text-decoration: none;
-        }
-        .tribute-nav .nav-links{
-            display: flex;
-            flex-wrap: wrap;
-            gap: 16px;
-        }
-        .tribute-nav .nav-links a {
-            color: #3a2f2f;
-            text-decoration: none;
-            font-weight: bold;
-            padding: 6px 10px;
-            border-radius: 6px;
-            transition: background-color 0.2s ease, color 0.2s ease;
-        }
-        .tribute-nav .nav-links a:hover {
-            background-color: #3a2f2f;
-            color: #f4f4f0;
-        }
-
-        h1{
-            text-align: center;
-        }
-        .underlineHeading{
-            text-decoration: underline;
-        }
-        .headingFont27{
-            font-size: 27px;
-        }
-         #icctrophy{
-            background-color: #818379;
-        }
-        .btn{
-            background-color: #030407 ;
-            border: 1px dashed #1558C9;
-            color: #F7F7F7;
-            padding: 10px 20px;
-            border-radius: 10px;
-            outline: 5px solid #D4FF24;
-        }
-        .btn:hover{
-            background-color: #F7F7F7;
-            color: #080808;
-            outline: 5px solid #F20B18;
-        }
-        .headerImage img{
-            width: 100%;
-            height: 450px;
-        }
-        .imageOne{
-            width: 300px;
-            height: 300px;
-            border-radius: 50%;
-
-        }
-        .imageTwo{
-            width: 300px;
-            height: 200px;
-            border-radius: 0px 40px 0 40px;
-        }
-        .imageTwo:hover{
-            border-radius: 40px 0 40px 0;
-            
-        }
-        .imageThree{
-            width: 200px;
-            height: 300px;
-            border: 5px solid gray;
-        }
-        .imageThree:hover{
-            border: 5px solid oklch(62.793% 0.25768 29.223);
-        }
-        .imageFour{
-            width: 500px;
-            height: 250px;
-            border: 5px solid transparent;
-            outline: 5px dashed oklch(62.793% 0.25768 29.223);
-        }
-        .imageFive{
-            width: 200px;
-            height: 300px;
-            border: 5px solid gray;
-        }
-        .imageSix{
-            width: 200px;
-            height: 300px;
-            border: 5px solid gray;
-        }
-        .imageSeven{
-            width: 200px;
-            height: 300px;
-            border: 5px solid gray;
-        }
-        .imageEight{
-            width: 200px;
-            height: 300px;
-            border: 5px solid gray;
-        }
-        .dhoni-table{
-            width: 85%;
-            max-width: 800px;
-            margin: 20px auto;
-            border-collapse: collapse;
-            background-color: #ffffff;
-            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-        }
-        .dhoni-table th,
-        .dhoni-table td {
-            border: 1px solid #ddd;
-            padding: 8px;
-            text-align: left;
-        }
-        .dhoni-table thead {
-            background-color: #f2f2f2;
-        }
-        .dhoni-table tbody tr:nth-child(even) {
-            background-color: #f2f2f2;
-        }
-        .dhoni-table tbody tr:hover {
-            background-color: #ddd;
-        }
-        .tribute-footer {
-            background-color: #e4dfdf;
-            padding: 20px;
-            text-align: center;
-            font-size: 14px;
-            color: #3f3b3b;
-        }
-        .tribute-footer p {
-            margin: 5px 0;
-        }
-
-    </style>
+    <meta name="description" content="A tribute page dedicated to Mahendra Singh Dhoni — Captain Cool, India's iconic wicket-keeper batsman and only captain to win all three major ICC trophies.">
+    <title>MS Dhoni • 07 | The Captain Cool Tribute</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
-    <nav class="tribute-nav">
-        <a href="#home" class="nav-brand">MS DHONI • 07</a>
-        <div class="nav-links">
-            <a href="#home">Home</a>
-            <a href="#imgGal">Image Gallery</a>
-            <a href="#icctrophy">Trophy</a>
-            <a href="#award">Award</a>
+    <!-- Navigation -->
+    <nav class="tribute-nav" aria-label="Primary navigation">
+        <div class="container nav-inner">
+            <a href="#home" class="nav-brand">
+                <span class="brand-badge">07</span>
+                <span>MS DHONI</span>
+            </a>
+
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#biography">Biography</a></li>
+                <li><a href="#imgGal">Gallery &amp; Media</a></li>
+                <li><a href="#icctrophy">Trophies</a></li>
+                <li><a href="#award">Awards</a></li>
+                <li><a href="#fromRanchiToIPL">Legacy</a></li>
+                <li><a href="#contact">Location</a></li>
+            </ul>
         </div>
     </nav>
 
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <img src="./assets/images.jpg" alt="Mahendra Singh Dhoni portrait banner" class="hero-bg">
+        <div class="hero-overlay"></div>
 
-
-    <header id="home">
-        <h1 style="color: rgb(87, 87, 4); text-align: center;">Mahendra Singh Dhoni</h1>
-        <hr>
-        <p title="This is information">
-            <b>Mahendra Singh Dhoni</b>; Born. July 7, 1981, in Ranchi, Jharkhand <i>India</i>. He is a former Indian international cricketer and captain of the Indian national team, having led India in limited-overs cricket from 2007 to 2017 and in Test cricket from 2008 to 2014. Rising from humble beginnings in Ranchi, he went on to achieve remarkable success on the global stage, including winning the 2007 ICC T20 World Cup, the 2011 ICC Cricket World Cup, and the 2013 ICC Champions Trophy. <i>He is widely regarded as one of the greatest wicket-keeper batsmen and captains in the history of cricket, admired worldwide for his calm composure under pressure, sharp tactical mind, and iconic finishing abilities.</i></p>
-            <div style="text-align: center;margin-bottom: 10px;"> <button class="btn">READ MORE INFORMATION</button> </div>
-            <div align="center">
-            <iframe width="760" height="415" 
-            src="https://www.youtube.com/embed/CDiLnkkNqNw?si=Pwa5Lx3OYwKwptGT" title="MS Dhoni - The Untold Story | Official Trailer | Sushant Singh Rajput | Kiara Advani | Neeraj Pandey" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-        </div>
-
-        
-    </header><marquee behavior="scroll" direction="left" class="tribute-marquee">Welcome to the MS Dhoni Tribute Page! • Born in Ranchi (July 7, 1981) • Captain Cool • 2007 T20 World Cup • 2011 ODI World Cup • 2013 Champions Trophy • 5x IPL Champion with CSK • Padma Bhushan &amp; Khel Ratna Awardee</marquee>
-    <hr>
-    <section>
-        <div class="headerImage">
-            <img src="./assets/images.jpg" alt="MS Dhoni">
-        </div>
-    </section>
-    <section id="imgGal">
-        <audio controls>
-            <source src="./assets/kaun_tujhe_yu.mp3" type="audio/mpeg">
-            your browser does not support the audio element.
-        </audio>
-        <video controls width="640" height="360">
-            <source src="./assets/WhatsApp Video 2026-12-02 at 6.14.25 PM.mp4" type="video/mp4">
-            your browser does not support the video element.
-        </video>
-
-        <div>
-           <h1 >Image Gallery</h1>
-           <img src="./assets/image01.webp"
-        class="imageOne">
-        <img src="./assets/image02.webp"
-        class="imageTwo">
-        <img src="./assets/image03.webp"
-        class="imageThree">
-        <img src="./assets/image04.webp"
-        class="imageFour">
-        <img src="./assets/image05.webp"
-        class="imageFive">
-        <img src="./assets/image06.webp"
-        class="imageSix"> 
-        <img src="./assets/image07.webp"
-        class="imageSeven"> 
-        <img src="./assets/image08.webp"
-        class="imageEight"> 
-        </div>
-    </section>
-    <section id="icctrophy">
-        <h1>ICC Trophies</h1>
-        <h3>MS Dhoni is the only captain in the history of cricket to win all three major ICC trophies.</h3>
-        <ol>
-            <li>2007 ICC T20 World Cup</li>
-            <li>2011 ICC Cricket World Cup</li>
-            <li>2013 ICC Champions Trophy</li>
-        </ol>
-        
-        <h1>IPL Trophies</h1>
-        <h3>IPL Titles Won as Captain (Chennai Super Kings)</h3>
-    <ol>
-        <li>2010 IPL</li>
-        <li>2011 IPL</li>
-        <li>2018 IPL</li>
-        <li>2021 IPL</li>
-        <li>2023 IPL</li>
-    </ol>
-    <h3>Other International Series & Achievements</h3>
-    <ol>
-        <li>2010 Asia Cup</li>
-        <li>2011 CB Series (Australia)</li>
-        <li>2012 Asia Cup</li>
-        <li>2013 Border-Gavaskar Trophy (India)</li>
-        <li>2016 Asia Cup</li>
-    </ol>
-    <h3>Franchise & Domestic Tournaments (As Captain)</h3>
-    <ol>
-        <li>2007 Indian Premier League (Chennai Super Kings)</li>
-        <li>2009 Indian Premier League (Chennai Super Kings)</li>
-        <li>2010 Indian Premier League (Chennai Super Kings)</li>
-        <li>2011 Indian Premier League (Chennai Super Kings)</li>
-        <li>2018 Indian Premier League (Chennai Super Kings)</li>
-        <li>2021 Indian Premier League (Chennai Super Kings)</li>
-        <li>2023 Indian Premier League (Chennai Super Kings)</li>
-    </ol>
-    </section>
-    <section id="award">
-        <h1>Awards & Recognition</h1>
-        <pre>
-            <h4 class="underlineHeading headingFont37"> National Honours (India) </h4>
-            <lo>
-                <li>Padma Bhushan (2018) - India's third-highest civilian award</li>
-                <li>Padma Shri (2009) - India's fourth-highest civilian award</li>
-                <li>Major Dhyan Chand Khel Ratna Award (2007) - India's highest sporting honour</li>
-            </lo>
-
-            <h4 class="underlineHeading headingFont37"> ICC Awards </h4>
-            <lo>
-                <li>ICC ODI Player of the Year (2008, 2009)</li>
-                <li>ICC T20I Player of the Year (2007)</li>
-                <li>ICC Spirit of Cricket Award (2011)</li>
-                <li>ICC World Cup Player of the Tournament (2011)</li>
-            </lo>
-            <h4 class="underlineHeading">Other Notable Recognitions</h4>
-            <lo>
-                <li>CNN-News18 Indian of the Year (2011)</li>
-                <li>Castrol Indian Cricketer of the Year (2011)</li>
-                <li>LG People's Choice Award (2013)</li>
-                <li>MTV Youth Icon of the Year (2006)</li>
-                <li>Honorary Lieutenant Colonel in the Territorial Army (2011)</li>
-            </lo>
-        </pre>
-    </section>
-    <article>
-        <h1>MS Dhoni's Legacy</h1>
-        <p>
-            MS Dhoni's legacy extends beyond his cricketing achievements. He is admired for his calm demeanor, strategic acumen, and ability to lead by example. His contributions to Indian cricket have left an indelible mark on the sport, inspiring countless young cricketers to pursue their dreams.
-        </p>
-        <br>
-        <h1>From Ranchi to IPL</h1>
-        <section id="fromRanchiToIPL">
-            <p>
-                From his humble beginnings in Ranchi, MS Dhoni's journey to becoming one of the most successful captains in cricket history is a testament to his dedication and perseverance. His leadership in the Indian Premier League (IPL) has been instrumental in shaping the Chennai Super Kings into one of the most formidable teams in the league.
+        <div class="container hero-content">
+            <span class="hero-pill">Captain Cool • Jersey #07</span>
+            <h1 class="hero-title">Mahendra Singh Dhoni</h1>
+            <p class="hero-subtitle">
+                Born July 7, 1981 in Ranchi, Jharkhand. Former Indian captain, master finisher, and the only skipper in cricket history to lift all three major ICC white-ball trophies.
             </p>
-        <table class="dhoni-table">
-            <thead>
-                <tr>
-                    <th>Year</th>
-                    <th>Event</th>
-                    <th>Location</th>
-                </tr>
-            </thead>
-            <tr>
-                <td>2007</td>
-                <td>Indian Premier League</td>
-                <td>Chennai</td>
-            </tr>
-            <tr>
-                <td>2009</td>
-                <td>Indian Premier League</td>
-                <td>Chennai</td>
-            </tr>
-            <tr>
-                <td>2010</td>
-                <td>Indian Premier League</td>
-                <td>Chennai</td>
-            </tr>
-            <tr>
-                <td>2011</td>
-                <td>Indian Premier League</td>
-                <td>Chennai</td>
-            </tr>
-            <tr>
-                <td>2018</td>
-                <td>Indian Premier League</td>
-                <td>Chennai</td>
-            </tr>
-            <tr>
-                <td>2021</td>
-                <td>Indian Premier League</td>
-                <td>Chennai</td>
-            </tr>
-            <tr>
-                <td>2023</td>
-                <td>Indian Premier League</td>
-                <td>Chennai</td>
-            </tr>
-        </table >
-        </section>
-        <section >
-            <h1 class="underlineHeading">Contact MS Dhoni </h1 >
-            <div >
-                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3792.511535570178!2d73.3752343752451!3d18.094153882060155!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be82b8fd0e75791%3A0x5d8931487761da3f!2sM%20S%20Dhoni%20villa!5e0!3m2!1sen!2sin!4v1795166287948!5m2!1sen!2sin" 
-        width="600" height="450" style="border:0;" allowfullscreen="" 
-        loading="lazy" 
-        referrerpolicy="strict-origin-when-cross-origin"></iframe>
-        
+
+            <div class="hero-actions">
+                <a href="#icctrophy" class="btn btn-primary">Explore Trophies</a>
+                <a href="#biography" class="btn btn-outline">Read Biography</a>
+                <a href="#imgGal" class="btn btn-outline">Watch &amp; Listen</a>
+            </div>
+
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-value">3</span>
+                    <span class="stat-label">ICC Trophies</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-value">5</span>
+                    <span class="stat-label">IPL Titles (CSK)</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-value">17,266</span>
+                    <span class="stat-label">International Runs</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-value">829</span>
+                    <span class="stat-label">Int'l Dismissals</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Smooth CSS Ticker -->
+    <div class="ticker-wrap" aria-label="Career highlights ticker">
+        <div class="ticker-track">
+            <div class="ticker-content">
+                <span>Born in Ranchi (July 7, 1981)</span>
+                <span>Captain Cool • Jersey #07</span>
+                <span>2007 ICC T20 World Cup Champion</span>
+                <span>2011 ICC Cricket World Cup Champion</span>
+                <span>2013 ICC Champions Trophy Winner</span>
+                <span>5x IPL Champion with Chennai Super Kings</span>
+                <span>Padma Bhushan &amp; Major Dhyan Chand Khel Ratna Awardee</span>
+            </div>
+            <div class="ticker-content" aria-hidden="true">
+                <span>Born in Ranchi (July 7, 1981)</span>
+                <span>Captain Cool • Jersey #07</span>
+                <span>2007 ICC T20 World Cup Champion</span>
+                <span>2011 ICC Cricket World Cup Champion</span>
+                <span>2013 ICC Champions Trophy Winner</span>
+                <span>5x IPL Champion with Chennai Super Kings</span>
+                <span>Padma Bhushan &amp; Major Dhyan Chand Khel Ratna Awardee</span>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <!-- Biography & Trailer Section -->
+        <section id="biography" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">The Untold Story</span>
+                    <h2 class="section-title">From Ranchi to World Cricket Legend</h2>
+                    <p class="section-subtitle">
+                        Rising from humble beginnings as a ticket collector in Kharagpur to leading India to the pinnacle of world cricket.
+                    </p>
+                </div>
+
+                <div class="bio-grid">
+                    <article class="bio-card">
+                        <h3>Biography &amp; Leadership</h3>
+                        <p>
+                            <strong>Mahendra Singh Dhoni</strong> (born July 7, 1981, in Ranchi, Jharkhand, India) is a former Indian international cricketer and one of the most celebrated captains in cricket history. He led India in limited-overs cricket from 2007 to 2017 and in Test cricket from 2008 to 2014.
+                        </p>
+                        <p>
+                            Widely admired for his calm composure under extreme pressure, lightning-fast glovework behind the stumps, and iconic finishing abilities, Dhoni transformed Indian cricket into a fearless, winning unit across all formats.
+                        </p>
+
+                        <div id="bioExtra" class="bio-extra">
+                            <p>
+                                Under his captaincy, India achieved the <strong>No. 1 ICC Test Ranking</strong> for the first time in 2009 and swept all three major ICC limited-overs tournaments: the 2007 World Twenty20, the 2011 Cricket World Cup (ending a 28-year wait with his unforgettable six at Wankhede), and the 2013 Champions Trophy.
+                            </p>
+                            <p>
+                                In franchise cricket, he became the heart and soul of <strong>Chennai Super Kings (CSK)</strong>, guiding the franchise to five Indian Premier League titles and two Champions League T20 trophies.
+                            </p>
+                        </div>
+
+                        <button type="button" id="readMoreBtn" class="btn btn-primary" aria-expanded="false">
+                            Read More Information
+                        </button>
+                    </article>
+
+                    <div class="video-embed-card">
+                        <div class="aspect-16-9">
+                            <iframe
+                                src="https://www.youtube.com/embed/CDiLnkkNqNw?si=Pwa5Lx3OYwKwptGT"
+                                title="MS Dhoni - The Untold Story | Official Trailer"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                allowfullscreen
+                                loading="lazy">
+                            </iframe>
+                        </div>
+                        <div class="media-caption">
+                            <strong>MS Dhoni: The Untold Story</strong> — Official biopic trailer celebrating his inspiring journey.
+                        </div>
+                    </div>
+                </div>
             </div>
         </section>
-        <div align="right">
-            <a href="#home">&#8593; Back to Top</a>
+
+        <!-- Media & Image Gallery Section -->
+        <section id="imgGal" class="section section-alt">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Visual &amp; Audio Archive</span>
+                    <h2 class="section-title">Media &amp; Image Gallery</h2>
+                    <p class="section-subtitle">
+                        Listen to the tribute track, watch the tribute clip, and click any photograph to view it in full screen.
+                    </p>
+                </div>
+
+                <div class="media-showcase">
+                    <div class="media-box">
+                        <div>
+                            <h3>Tribute Soundtrack</h3>
+                            <p><em>Kaun Tujhe Yu</em> — A soulful melody celebrating Dhoni's inspiring journey.</p>
+                        </div>
+                        <audio controls preload="metadata">
+                            <source src="./assets/kaun_tujhe_yu.mp3" type="audio/mpeg">
+                            Your browser does not support the audio element.
+                        </audio>
+                    </div>
+
+                    <div class="media-box">
+                        <div>
+                            <h3>Tribute Video</h3>
+                            <p>Memorable moments of Captain Cool on and off the field.</p>
+                        </div>
+                        <video controls preload="metadata">
+                            <source src="./assets/WhatsApp Video 2026-12-02 at 6.14.25 PM.mp4" type="video/mp4">
+                            Your browser does not support the video element.
+                        </video>
+                    </div>
+                </div>
+
+                <div class="gallery-grid" id="galleryGrid">
+                    <figure class="gallery-item" data-caption="MS Dhoni — Captain Cool in Action">
+                        <img src="./assets/image01.webp" alt="MS Dhoni iconic moment 1" loading="lazy">
+                        <figcaption class="gallery-overlay">Captain Cool in Action</figcaption>
+                    </figure>
+                    <figure class="gallery-item" data-caption="MS Dhoni — Calm Under Pressure">
+                        <img src="./assets/image02.webp" alt="MS Dhoni iconic moment 2" loading="lazy">
+                        <figcaption class="gallery-overlay">Calm Under Pressure</figcaption>
+                    </figure>
+                    <figure class="gallery-item" data-caption="MS Dhoni — The Master Finisher">
+                        <img src="./assets/image03.webp" alt="MS Dhoni iconic moment 3" loading="lazy">
+                        <figcaption class="gallery-overlay">The Master Finisher</figcaption>
+                    </figure>
+                    <figure class="gallery-item" data-caption="MS Dhoni — Leading from the Front">
+                        <img src="./assets/image04.webp" alt="MS Dhoni iconic moment 4" loading="lazy">
+                        <figcaption class="gallery-overlay">Leading from the Front</figcaption>
+                    </figure>
+                    <figure class="gallery-item" data-caption="MS Dhoni — Lightning Behind the Stumps">
+                        <img src="./assets/image05.webp" alt="MS Dhoni iconic moment 5" loading="lazy">
+                        <figcaption class="gallery-overlay">Behind the Stumps</figcaption>
+                    </figure>
+                    <figure class="gallery-item" data-caption="MS Dhoni — Pride of India">
+                        <img src="./assets/image06.webp" alt="MS Dhoni iconic moment 6" loading="lazy">
+                        <figcaption class="gallery-overlay">Pride of India</figcaption>
+                    </figure>
+                    <figure class="gallery-item" data-caption="MS Dhoni — Thala of Chennai">
+                        <img src="./assets/image07.webp" alt="MS Dhoni iconic moment 7" loading="lazy">
+                        <figcaption class="gallery-overlay">Thala of Chennai</figcaption>
+                    </figure>
+                    <figure class="gallery-item" data-caption="MS Dhoni — Helicopter Shot Legacy">
+                        <img src="./assets/image08.webp" alt="MS Dhoni iconic moment 8" loading="lazy">
+                        <figcaption class="gallery-overlay">Helicopter Shot Legacy</figcaption>
+                    </figure>
+                    <figure class="gallery-item" data-caption="MS Dhoni — Forever Jersey #07">
+                        <img src="./assets/image09.webp" alt="MS Dhoni iconic moment 9" loading="lazy">
+                        <figcaption class="gallery-overlay">Forever Jersey #07</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trophies Section -->
+        <section id="icctrophy" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Silverware &amp; Glory</span>
+                    <h2 class="section-title">Trophies &amp; Captaincy Honours</h2>
+                    <p class="section-subtitle">
+                        MS Dhoni is the only captain in the history of cricket to win all three major ICC trophies.
+                    </p>
+                </div>
+
+                <div class="cards-grid">
+                    <article class="info-card">
+                        <span class="card-icon" aria-hidden="true">🏆</span>
+                        <h3>ICC Trophies</h3>
+                        <ul class="styled-list">
+                            <li>2007 ICC World Twenty20 (South Africa)</li>
+                            <li>2011 ICC Cricket World Cup (India)</li>
+                            <li>2013 ICC Champions Trophy (England)</li>
+                            <li>ICC Test Championship Mace (2010 &amp; 2011)</li>
+                        </ul>
+                    </article>
+
+                    <article class="info-card">
+                        <span class="card-icon" aria-hidden="true">🦁</span>
+                        <h3>IPL &amp; CLT20 Titles (CSK)</h3>
+                        <ul class="styled-list">
+                            <li>2010 Indian Premier League</li>
+                            <li>2011 Indian Premier League</li>
+                            <li>2018 Indian Premier League</li>
+                            <li>2021 Indian Premier League</li>
+                            <li>2023 Indian Premier League</li>
+                            <li>2010 &amp; 2014 Champions League T20</li>
+                        </ul>
+                    </article>
+
+                    <article class="info-card">
+                        <span class="card-icon" aria-hidden="true">🌏</span>
+                        <h3>Major International Series</h3>
+                        <ul class="styled-list">
+                            <li>2008 Commonwealth Bank Series (Australia)</li>
+                            <li>2010 Asia Cup (Sri Lanka)</li>
+                            <li>2010 &amp; 2013 Border-Gavaskar Trophy</li>
+                            <li>2016 Asia Cup T20 (Bangladesh)</li>
+                            <li>First bilateral ODI series wins in NZ &amp; SL</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Awards & Recognition Section -->
+        <section id="award" class="section section-alt">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Honours &amp; Accolades</span>
+                    <h2 class="section-title">Awards &amp; Recognition</h2>
+                    <p class="section-subtitle">
+                        Recognised by the Government of India, the ICC, and millions of fans worldwide.
+                    </p>
+                </div>
+
+                <div class="cards-grid">
+                    <article class="info-card">
+                        <span class="card-icon" aria-hidden="true">🇮🇳</span>
+                        <h3>National Honours</h3>
+                        <ul class="styled-list">
+                            <li>Padma Bhushan (2018) — India's third-highest civilian award</li>
+                            <li>Padma Shri (2009) — India's fourth-highest civilian award</li>
+                            <li>Major Dhyan Chand Khel Ratna (2007) — India's highest sporting honour</li>
+                            <li>Honorary Lieutenant Colonel, Territorial Army (2011)</li>
+                        </ul>
+                    </article>
+
+                    <article class="info-card">
+                        <span class="card-icon" aria-hidden="true">🏏</span>
+                        <h3>ICC Awards</h3>
+                        <ul class="styled-list">
+                            <li>ICC ODI Player of the Year (2008 &amp; 2009)</li>
+                            <li>ICC Spirit of Cricket Award (2011)</li>
+                            <li>ICC Award for Spirit of Cricket of the Decade (2020)</li>
+                            <li>ICC Men's ODI &amp; T20I Team of the Decade Captain</li>
+                        </ul>
+                    </article>
+
+                    <article class="info-card">
+                        <span class="card-icon" aria-hidden="true">⭐</span>
+                        <h3>Other Notable Recognitions</h3>
+                        <ul class="styled-list">
+                            <li>CNN-News18 Indian of the Year (2011)</li>
+                            <li>Castrol Indian Cricketer of the Year (2011)</li>
+                            <li>LG People's Choice Award (2013)</li>
+                            <li>MTV Youth Icon of the Year (2006)</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Legacy & Career Milestones Table -->
+        <section id="fromRanchiToIPL" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Enduring Impact</span>
+                    <h2 class="section-title">MS Dhoni's Legacy &amp; Major Finals</h2>
+                    <p class="section-subtitle">
+                        From Ranchi to global cricket stadiums, a timeline of championship triumphs.
+                    </p>
+                </div>
+
+                <div class="legacy-banner">
+                    <p>
+                        MS Dhoni's legacy extends far beyond numbers and trophies. Admired for his unshakeable calm, razor-sharp tactical instincts, and selfless leadership, he mentored a generation of Indian cricketers and proved that belief and composure can conquer any pressure.
+                    </p>
+                    <p>
+                        In the Indian Premier League, his leadership turned Chennai Super Kings into one of the most consistent and beloved franchises in world sport, reaching 10 IPL finals and lifting 5 championships.
+                    </p>
+                </div>
+
+                <blockquote class="quote-box">
+                    “You don't play for the crowd, you play for the country.”
+                    <cite>— Mahendra Singh Dhoni</cite>
+                </blockquote>
+
+                <div class="table-wrap">
+                    <table class="dhoni-table">
+                        <thead>
+                            <tr>
+                                <th>Year</th>
+                                <th>Tournament</th>
+                                <th>Team Led</th>
+                                <th>Final Venue</th>
+                                <th>Result</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>2007</td>
+                                <td>ICC World Twenty20</td>
+                                <td>India</td>
+                                <td>Johannesburg</td>
+                                <td><span class="badge-win">Champions</span></td>
+                            </tr>
+                            <tr>
+                                <td>2010</td>
+                                <td>Indian Premier League</td>
+                                <td>Chennai Super Kings</td>
+                                <td>Mumbai (DY Patil)</td>
+                                <td><span class="badge-win">Champions</span></td>
+                            </tr>
+                            <tr>
+                                <td>2011</td>
+                                <td>ICC Cricket World Cup</td>
+                                <td>India</td>
+                                <td>Mumbai (Wankhede)</td>
+                                <td><span class="badge-win">Champions</span></td>
+                            </tr>
+                            <tr>
+                                <td>2011</td>
+                                <td>Indian Premier League</td>
+                                <td>Chennai Super Kings</td>
+                                <td>Chennai (Chepauk)</td>
+                                <td><span class="badge-win">Champions</span></td>
+                            </tr>
+                            <tr>
+                                <td>2013</td>
+                                <td>ICC Champions Trophy</td>
+                                <td>India</td>
+                                <td>Birmingham (Edgbaston)</td>
+                                <td><span class="badge-win">Champions</span></td>
+                            </tr>
+                            <tr>
+                                <td>2018</td>
+                                <td>Indian Premier League</td>
+                                <td>Chennai Super Kings</td>
+                                <td>Mumbai (Wankhede)</td>
+                                <td><span class="badge-win">Champions</span></td>
+                            </tr>
+                            <tr>
+                                <td>2021</td>
+                                <td>Indian Premier League</td>
+                                <td>Chennai Super Kings</td>
+                                <td>Dubai</td>
+                                <td><span class="badge-win">Champions</span></td>
+                            </tr>
+                            <tr>
+                                <td>2023</td>
+                                <td>Indian Premier League</td>
+                                <td>Chennai Super Kings</td>
+                                <td>Ahmedabad</td>
+                                <td><span class="badge-win">Champions</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Location Section -->
+        <section id="contact" class="section section-alt">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Landmark</span>
+                    <h2 class="section-title">MS Dhoni Villa</h2>
+                    <p class="section-subtitle">
+                        Explore the map location featured in the tribute project.
+                    </p>
+                </div>
+
+                <div class="map-card">
+                    <iframe
+                        class="map-frame"
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3792.511535570178!2d73.3752343752451!3d18.094153882060155!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be82b8fd0e75791%3A0x5d8931487761da3f!2sM%20S%20Dhoni%20villa!5e0!3m2!1sen!2sin!4v1795166287948!5m2!1sen!2sin"
+                        title="MS Dhoni Villa Map Location"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="strict-origin-when-cross-origin">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Lightbox Modal for Gallery -->
+    <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close image preview">&times;</button>
+        <button class="lightbox-prev" id="lightboxPrev" aria-label="Previous image">&#10094;</button>
+        <div class="lightbox-inner">
+            <img id="lightboxImg" src="" alt="">
+            <p id="lightboxCaption" class="lightbox-caption"></p>
         </div>
-        <footer class="tribute-footer">
+        <button class="lightbox-next" id="lightboxNext" aria-label="Next image">&#10095;</button>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">&#8593;</button>
+
+    <!-- Footer -->
+    <footer class="tribute-footer">
+        <div class="container">
             <p>Tribute to <strong>Mahendra Singh Dhoni</strong> — Captain Cool &amp; Cricket Legend.</p>
-            <p><small> &copy;2026 MS Dhoni Tribute Page | All Rights Reserved 2026</small></p>
-        </footer>
+            <p><small>&copy; 2026 MS Dhoni Tribute Page | All Rights Reserved</small></p>
+        </div>
+    </footer>
+
+    <script src="./script.js"></script>
 </body>
 </html>
